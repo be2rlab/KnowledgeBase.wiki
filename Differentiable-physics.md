@@ -11,7 +11,7 @@ Differentiable physics - это подход к симуляции, которы
 [Towards Computational Design of Shape and Control for Rigid Robots (phd thesis) Jie Xu](https://people.csail.mit.edu/jiex/thesis/phd_thesis.pdf) -- диссертация одно из создателей RoboGrammar. Освящен аспект применения дифференциальных симуляторов в задаче оптимизации формы манипулятора. Также про это есть отдельная [статья](https://arxiv.org/pdf/2107.07501.pdf). Самое интересно как всегда запрятано, в [доп материалах описаны](https://people.csail.mit.edu/jiex/papers/DiffHand/supp.pdf) loss. 
 
 Deep Learning in Scientific Computing -- Курс от мистеров из ETH Zürich про наше любимое. Я сам ещё не ознакомился но выглядит, так что стоит. 
-
+Внимание книга
 [Physics-based Deep Learning Book](https://physicsbaseddeeplearning.org/intro.html)
 
 * [ETH Zürich DLSC: Course Introduction](https://www.youtube.com/watch?v=y6wHpRzhhkA&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=1&pp=iAQB)
