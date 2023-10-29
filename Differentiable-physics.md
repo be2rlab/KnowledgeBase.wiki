@@ -10,7 +10,7 @@ Differentiable physics - это подход к симуляции, которы
 
 [Towards Computational Design of Shape and Control for Rigid Robots (phd thesis) Jie Xu](https://people.csail.mit.edu/jiex/thesis/phd_thesis.pdf) -- диссертация одно из создателей RoboGrammar. Освящен аспект применения дифференциальных симуляторов в задаче оптимизации формы манипулятора. Также про это есть отдельная [статья](https://arxiv.org/pdf/2107.07501.pdf). Самое интересно как всегда запрятано, в [доп материалах описаны](https://people.csail.mit.edu/jiex/papers/DiffHand/supp.pdf) loss. 
 
-[Deep Learning in Scientific Computing] -- Курс от мистеров из ETH Zürich про наше любимое. Я сам ещё не ознакомился но выглядит, так что стоит. 
+Deep Learning in Scientific Computing -- Курс от мистеров из ETH Zürich про наше любимое. Я сам ещё не ознакомился но выглядит, так что стоит. 
 
 * [ETH Zürich DLSC: Course Introduction](https://www.youtube.com/watch?v=y6wHpRzhhkA&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=1&pp=iAQB)
 
@@ -36,8 +36,6 @@ Differentiable physics - это подход к симуляции, которы
 
 * [ETH Zürich DLSC: Introduction to Differentiable Physics Part 1](https://www.youtube.com/watch?v=1Edfts3UzaY&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=12&pp=iAQB)
 
-* [ETH Zürich DLSC: Introduction to Differentiable Physics Part 2](https://www.youtube.com/watch?v=iQ96Bil0rjE&list=PLJkYEExhe7rYY5HjpIJbgo-
-
-
+* [ETH Zürich DLSC: Introduction to Differentiable Physics Part 2](https://www.youtube.com/watch?v=iQ96Bil0rjE&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=13&pp=iAQB)
 
  
