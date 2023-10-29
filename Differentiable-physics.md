@@ -8,7 +8,7 @@ Differentiable physics - это подход к симуляции, которы
 [DoJo](https://www.youtube.com/watch?v=TRtOESXJxJQ) -- структура похожая, но здесь авторы описали про новый движок. Написан на Julia. Разъясняют почему их движок лучше, попутно рассказывают про фришн кон, софт и хард контакт и градиент контактных взаимодействий. 
 ![изображение](https://github.com/be2rlab/KnowledgeBase/assets/40656018/e30e7ac7-38d3-464e-83a3-3a6faf58ec3d)
 
-[Towards Computational Design of Shape and Control for Rigid Robots (phd thesis) Jie Xu](https://people.csail.mit.edu/jiex/thesis/phd_thesis.pdf) -- диссертация одно из создателей RoboGrammar. Освящен аспект применения дифференциальных симуляторов в задаче оптимизации формы манипулятора.   
+[Towards Computational Design of Shape and Control for Rigid Robots (phd thesis) Jie Xu](https://people.csail.mit.edu/jiex/thesis/phd_thesis.pdf) -- диссертация одно из создателей RoboGrammar. Освящен аспект применения дифференциальных симуляторов в задаче оптимизации формы манипулятора. Также про это есть отдельная [статья](https://arxiv.org/pdf/2107.07501.pdf). Самое интересно как всегда запрятано, в [доп материалах описаны](https://people.csail.mit.edu/jiex/papers/DiffHand/supp.pdf) loss. 
 
 
  
