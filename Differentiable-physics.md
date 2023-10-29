@@ -12,6 +12,8 @@ Differentiable physics - это подход к симуляции, которы
 
 Deep Learning in Scientific Computing -- Курс от мистеров из ETH Zürich про наше любимое. Я сам ещё не ознакомился но выглядит, так что стоит. 
 
+[Physics-based Deep Learning Book](https://physicsbaseddeeplearning.org/intro.html)
+
 * [ETH Zürich DLSC: Course Introduction](https://www.youtube.com/watch?v=y6wHpRzhhkA&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=1&pp=iAQB)
 * [ETH Zürich DLSC: Introduction to Deep Learning Part 1](https://www.youtube.com/watch?v=q8bAXSBRz3k&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=2&pp=iAQB)
 * [ETH Zürich DLSC: Introduction to Deep Learning Part 2](https://www.youtube.com/watch?v=GWjnFVIGwIg&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=3&pp=iAQB)
