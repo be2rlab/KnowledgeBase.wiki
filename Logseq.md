@@ -5,6 +5,6 @@ open-source программа поможет с повседневными за
 
 Советы:
 - установите несколько полезных расширений:
-![image](https://github.com/be2rlab/KnowledgeBase/assets/65085868/2b8a84a0-d5c5-4341-ac0b-33692f0064cf width="50")
+![image](https://github.com/be2rlab/KnowledgeBase/assets/65085868/2b8a84a0-d5c5-4341-ac0b-33692f0064cf)
 
 
