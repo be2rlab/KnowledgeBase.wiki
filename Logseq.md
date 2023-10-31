@@ -9,7 +9,7 @@ open-source программа поможет с повседневными за
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/2b8a84a0-d5c5-4341-ac0b-33692f0064cf" width="350"> 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/09fcceb2-e2dc-4ee4-8f54-91149fdac361" width="1100"> 
 
-+ Logseq Markmap Plugin построит ментальные карты. Именно они дают представление о структуре информации в виде [ориентированного дерева]. Но построить карту можно только для определенной даты, не для всей старницы. (https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BE_(%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%B2)). 
++ Logseq Markmap Plugin построит ментальные карты. Именно они дают представление о структуре информации в виде [ориентированного дерева](https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BE_(%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%B2). Но построить карту можно только для определенной даты, не для всей старницы. 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/c4ccd25a-d948-44ce-898d-e49fbd8454f1" width="1100">
 
 + Logseq Plugin Bullet Threading нарисует связи: 
