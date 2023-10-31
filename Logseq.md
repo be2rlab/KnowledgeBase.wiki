@@ -6,7 +6,7 @@ open-source программа поможет с повседневными за
 Советы:
 * установите несколько полезных расширений: 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/2b8a84a0-d5c5-4341-ac0b-33692f0064cf" width="350"> 
-<img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/09fcceb2-e2dc-4ee4-8f54-91149fdac361" width="450"> 
+<img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/09fcceb2-e2dc-4ee4-8f54-91149fdac361" width="600"> 
 
 + Logseq Markmap Plugin построит ментальные карты: 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/c4ccd25a-d948-44ce-898d-e49fbd8454f1" width="800" height="300">
