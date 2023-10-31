@@ -5,6 +5,7 @@ open-source программа поможет с повседневными за
 
 #### Советы:
 - основная идея программы — научиться мыслить о структуре информации как о графе. Представляйте любую информацию, как какое-то утверждение из которого вытекает следующего. Из следующего вытекает еще одно и т.д. по цепочке. 
+- [объяснение](https://discuss.logseq.com/t/graphical-explanation-of-pages-blocks-and-references/15966) графовой структуры
 * установите несколько полезных расширений: 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/2b8a84a0-d5c5-4341-ac0b-33692f0064cf" width="350"> 
 <img src="https://github.com/be2rlab/KnowledgeBase/assets/65085868/09fcceb2-e2dc-4ee4-8f54-91149fdac361" width="1100"> 
