@@ -30,6 +30,9 @@ Deep Learning in Scientific Computing -- Курс от мистеров из ETH
 * [ETH Zürich DLSC: Fourier Neural Operators and Convolutional Neural Operators](https://www.youtube.com/watch?v=K-ZAKqzptTE&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=11&pp=iAQB)
 * [ETH Zürich DLSC: Introduction to Differentiable Physics Part 1](https://www.youtube.com/watch?v=1Edfts3UzaY&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=12&pp=iAQB)
 * [ETH Zürich DLSC: Introduction to Differentiable Physics Part 2](https://www.youtube.com/watch?v=iQ96Bil0rjE&list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm&index=13&pp=iAQB)
+[DLSC-github](https://github.com/mroberto166/CAMLab-DLSCTutorials)
+
+[DLSC-github2](https://github.com/benmoseley/DLSC-2023)
 
 ## Пулл статей
 [ссылка на кролика](https://www.researchrabbitapp.com/collection/public/PLO5R95MZG)
