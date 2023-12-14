@@ -36,6 +36,8 @@ Deep Learning in Scientific Computing -- Курс от мистеров из ETH
 
 [DLSC-github2](https://github.com/benmoseley/DLSC-2023)
 
+[Примеры использования Brax](https://github.com/DesmondZhong/diff_sim_grads)
+
 ## Пулл статей
 [ссылка на кролика](https://www.researchrabbitapp.com/collection/public/PLO5R95MZG)
  
