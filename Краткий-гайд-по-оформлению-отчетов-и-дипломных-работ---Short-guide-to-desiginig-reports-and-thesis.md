@@ -17,7 +17,9 @@
 Редакторы: 
 - [TeXstudio](https://www.texstudio.org/)
 - [LyX](https://www.lyx.org/) - По редактированию похож на Word
-- [VS Code](https://code.visualstudio.com/) или любой другой текстовый редактор. [Инструкция](https://www.geekering.com/programming-languages/filipesalgueiro/how-to-write-latex-documents-using-visual-studio-code/) по настройке VS Code для LaTeX
+- [VS Code](https://code.visualstudio.com/) или любой другой текстовый редактор. [Инструкция](https://www.geekering.com/programming-languages/filipesalgueiro/how-to-write-latex-documents-using-visual-studio-code/) по настройке VS Code для LaTeX.
+
+
 
 Вики:
 - [LaTex Wiki](https://www.overleaf.com/learn)
