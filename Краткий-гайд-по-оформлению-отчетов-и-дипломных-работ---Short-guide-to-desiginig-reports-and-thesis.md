@@ -19,6 +19,7 @@
 - [LyX](https://www.lyx.org/) - По редактированию похож на Word
 - [VS Code](https://code.visualstudio.com/) или любой другой текстовый редактор. [Инструкция](https://www.geekering.com/programming-languages/filipesalgueiro/how-to-write-latex-documents-using-visual-studio-code/) по настройке VS Code для LaTeX
 
+Вики:
 - [LaTex Wiki](https://www.overleaf.com/learn)
 
 # On English
@@ -36,11 +37,12 @@ You can use online editors to edit LaTex files:
 - [Overleaf](https://www.overleaf.com/) --- For the free version, the number of compiled sheets is limited
 - [Papeeria](https://www.papeeria.com/landing) --- There are a limited number of closed and open projects for the free version
 
-Or you can use the LaTeX distribution to build the project locally. For Linux/Windows: [MiKTeX](https://miktex.org/) or [TeX Live](https://www.tug.org/texlive). I advise you to use TeX Live, as it contains a full set of libraries. For MiKTeX you will need to install all the libraries yourself. Another option is to use the instructions in [GHOST repository](https://github.com/latex-g7-32/latex-g7-32) to build the project in Docker. 
+Or you can use the LaTeX distribution to build the project locally. For Linux/Windows: [MiKTeX](https://miktex.org/) or [TeX Live](https://www.tug.org/texlive). I advise you to use TeX Live, as it contains a full set of libraries. For MiKTeX you will need to install all the libraries yourself. Another option is to use the instructions in [GOST repository](https://github.com/latex-g7-32/latex-g7-32) to build the project in Docker. 
 
 Editors: 
 - [TeXstudio](https://www.texstudio.org/)
 - [LyX](https://www.lyx.org/) - Similar to Word editing expirience 
 - [VS Code](https://code.visualstudio.com/) or any other text editor. [Instructions](https://www.geekering.com/programming-languages/filipesalgueiro/how-to-write-latex-documents-using-visual-studio-code/) for setting up VS Code for LaTeX
 
+Wiki:
 - [LaTex Wiki](https://www.overleaf.com/learn)
