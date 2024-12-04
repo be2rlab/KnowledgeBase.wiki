@@ -8,3 +8,6 @@
 
 
 [Курс яндекса по RL](https://github.com/yandexdataschool/Practical_RL)
+
+
+[FrozenLake](https://gymnasium.farama.org/tutorials/training_agents/FrozenLake_tuto/) - Есть хорошая визулизация Q функции
