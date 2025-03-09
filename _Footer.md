@@ -1,1 +1,0 @@
-[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - При участии Richard Sutton, содержит домашки и лекции 2024 год. 
