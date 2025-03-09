@@ -1,7 +1,7 @@
 [Легендарная кинига с белкой](https://arxiv.org/pdf/2201.09746) - Для RL очень хороший основательный коспект с теорией на русском.
 
 
-[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - При участии Richard Sutton, содержит домашки и лекции 2024 год. 
+[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - При участии Richard Sutton, содержит домашки и лекции 2025 год. 
 
 
 [Лилс блог](https://lilianweng.github.io/posts/2018-02-19-rl-overview/#key-concepts) - Шпаргалка по разным алгоритма RL.
