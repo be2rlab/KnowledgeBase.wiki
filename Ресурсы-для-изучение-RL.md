@@ -1,7 +1,4 @@
-[Легендарная кинига с белкой](https://arxiv.org/pdf/2201.09746) - Для RL очень хороший основательный коспект с теорией на русском.
-
-
-[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - При участии Richard Sutton, содержит домашки и лекции 2025 год. 
+[Легендарная кинига с белкой](https://arxiv.org/pdf/2201.09746) - Для RL очень хороший основательный конспект с теорией на русском.
 
 
 [Лилс блог](https://lilianweng.github.io/posts/2018-02-19-rl-overview/#key-concepts) - Шпаргалка по разным алгоритма RL.
@@ -13,4 +10,7 @@
 [Курс яндекса по RL](https://github.com/yandexdataschool/Practical_RL)
 
 
-[FrozenLake](https://gymnasium.farama.org/tutorials/training_agents/FrozenLake_tuto/) - Есть визулизация Q функции для клетки
+[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - Лекции на персидском, зато есть домашки. 
+
+
+[FrozenLake](https://gymnasium.farama.org/tutorials/training_agents/FrozenLake_tuto/) - Есть визуализация Q функции для клетки
