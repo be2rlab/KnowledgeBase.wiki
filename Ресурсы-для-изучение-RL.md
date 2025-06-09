@@ -12,8 +12,4 @@
 
 [Курс яндекса по RL](https://github.com/yandexdataschool/Practical_RL)
 
-
-[Курс от  Sharif University of Technology](https://deeprlcourse.github.io/) - Лекции на персидском, зато есть домашки. 
-
-
-[FrozenLake](https://gymnasium.farama.org/tutorials/training_agents/FrozenLake_tuto/) - Есть визуализация Q функции для клетки
+[Understanding Deep Learning](https://udlbook.github.io/udlbook/)
