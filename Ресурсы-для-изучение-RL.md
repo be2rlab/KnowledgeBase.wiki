@@ -12,4 +12,4 @@
 
 [Курс яндекса по RL](https://github.com/yandexdataschool/Practical_RL)
 
-[Understanding Deep Learning](https://udlbook.github.io/udlbook/)
+[Understanding Deep Learning](https://udlbook.github.io/udlbook/) - Отличный курс по машинному обучению
